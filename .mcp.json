@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dynamail": {
+      "type": "http",
+      "url": "https://dynamail.io/mcp"
+    }
+  }
+}

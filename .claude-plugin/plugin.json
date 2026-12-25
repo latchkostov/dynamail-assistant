@@ -1,0 +1,25 @@
+{
+  "name": "dynamail",
+  "displayName": "DynaMail",
+  "version": "1.0.0",
+  "description": "Make live countdown timers, fundraising thermometers, progress bars and number counters to paste into an email, newsletter or web page.",
+  "author": {
+    "name": "DynaMail",
+    "url": "https://dynamail.io"
+  },
+  "homepage": "https://dynamail.io/how-to/email-countdown-chatgpt-claude",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "newsletter",
+    "countdown timer",
+    "fundraising thermometer",
+    "progress bar"
+  ],
+  "documentationUrl": "https://dynamail.io/how-to/email-countdown-chatgpt-claude",
+  "supportUrl": "https://dynamail.io/support",
+  "privacyPolicyUrl": "https://dynamail.io/privacy",
+  "termsOfServiceUrl": "https://dynamail.io/terms",
+  "repository": "https://github.com/latchkostov/dynamail-assistant",
+  "icon": "./assets/icon.png"
+}
