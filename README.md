@@ -24,13 +24,13 @@ In the Claude apps, add `https://dynamail.io/mcp` as a custom connector. The [se
 
 ## Try it
 
-- "Make a countdown for my newsletter. The sale ends January 31 at 11:59 PM Eastern."
+- "Make a countdown for my newsletter. The sale ends January 31 at 11:59 PM Eastern. Use our green, #1F7A4D."
 - "We've raised $5,900 of $8,000. Make a thermometer for our email."
-- "Show 340 of 500 pre-orders as a progress bar in #1F7A4D."
+- "Show 340 of 500 pre-orders as a progress bar."
 
 ## What's inside
 
-- **A connection to `https://dynamail.io/mcp`**, DynaMail's own server. It needs no login. It receives only what your assistant sends to make the image, such as a date, an amount or a color.
+- **A connection to `https://dynamail.io/mcp`**, DynaMail's own server. It needs no login. It receives what your assistant sends to make the image, such as a date, an amount or a color. To prevent abuse, DynaMail also keeps a scrambled form of the internet address the request came from.
 - **A skill, `live-email-images`**, which teaches the assistant what to ask you and how to paste the image into your email platform.
 
 The plugin runs no code on your computer.

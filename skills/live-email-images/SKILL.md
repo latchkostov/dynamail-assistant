@@ -26,7 +26,8 @@ Each call makes a new public image, so ask first instead of guessing.
 - **Thermometer:** the amount raised, the goal and the currency if it isn't US dollars.
 - **Progress bar and counter:** the numbers. The words are part of each design, so choose the
   design whose words fit, and say so if none does.
-- **Color:** only if they mention a brand color. Pass it as hex.
+- **Color:** only if they mention a brand color. Pass it as hex. Some designs keep their own colors,
+  such as Pre-orders and Trees planted. If you pick one of those, say the color won't show.
 
 Don't put names, email addresses or other private details into an input. Anyone with the image link
 can see the image.
