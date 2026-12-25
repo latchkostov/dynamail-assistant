@@ -21,5 +21,5 @@
   "privacyPolicyUrl": "https://dynamail.io/privacy",
   "termsOfServiceUrl": "https://dynamail.io/terms",
   "repository": "https://github.com/latchkostov/dynamail-assistant",
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
