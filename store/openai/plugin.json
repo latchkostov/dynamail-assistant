@@ -24,7 +24,7 @@
         "shortDescription": "Live countdowns for your email",
         "longDescription": "Make a live image while you write a newsletter, and get the HTML to paste into your email. DynaMail makes four kinds: a countdown timer to a date you choose, a fundraising thermometer, a progress bar and a counter for one large number. A countdown shows the time left whenever the email is opened. A countdown and a thermometer come with a private edit link, so you can change the date or the total later.\n\nFor people who send newsletters and campaigns with Klaviyo, Mailchimp or another email platform. No DynaMail login is needed. Images are public to anyone who has their link, and each one has a monthly limit on how often it can load. DynaMail can't send email, read your contacts or change an image that already exists.",
         "developerName": "DynaMail",
-        "category": "Productivity",
+        "category": "Communication",
         "capabilities": [
           "Create countdown timer images",
           "Create fundraising and progress images",
